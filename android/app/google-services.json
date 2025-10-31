@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "266958974935",
+    "project_id": "hadera-test",
+    "storage_bucket": "hadera-test.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266958974935:android:cfbbbfc8a7493c0bf92592",
+        "android_client_info": {
+          "package_name": "com.example.hadera"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCH2vp3uGvnYVgoxBMSrG6C3iXxuUbxx20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
